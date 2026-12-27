@@ -1,0 +1,28 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Temporary and system files
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Experimental datasets
+notebooks/steptoe.morex.pheno*.csv
+notebooks/data_yield*.txt
+
+# Generated numerical results
+notebooks/resultados_tsallis_completo/
+notebooks/resultados_tsallis_melao/
+notebooks/theoretical_figures/
+
+# Bayesian inference intermediate files
+*.h5
+*.npz
