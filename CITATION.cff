@@ -1,17 +1,36 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the associated manuscript and acknowledge the original data sources."
+message: "If you use this software, please cite it and the associated research article."
+
 title: "Unifying Gaussian and Cauchy Genotype–Environment Response Models within Tsallis Statistics: A Bayesian Approach"
+
 type: software
+
 authors:
   - family-names: "de Lima"
     given-names: "Maxsuel M. F."
+
   - family-names: "Nunes"
     given-names: "Glauber H. S."
+
   - family-names: "Fulco"
     given-names: "Umberto L."
+
+version: "1.0.0"
+
+license: MIT
+
+url: "https://github.com/MaxsuelMFLima/Tsallis-Genotype-Environment"
+
+repository-code: "https://github.com/MaxsuelMFLima/Tsallis-Genotype-Environment"
+
 keywords:
   - Tsallis statistics
-  - genotype-environment interaction
+  - Nonextensive statistical mechanics
+  - Genotype-environment interaction
+  - Adaptability and stability
   - Bayesian inference
-  - nested sampling
-  - reaction norms
+  - Nested sampling
+  - q-Gaussian
+  - Reaction norms
+  - Barley
+  - Yellow melon
