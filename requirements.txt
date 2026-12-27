@@ -1,0 +1,11 @@
+# Versions recorded in the original melon inference configuration
+numpy==2.3.5
+scipy==1.17.0
+ultranest==4.5.0
+# Additional dependencies (exact original versions were not recorded)
+pandas
+matplotlib
+h5py
+corner
+jupyterlab
+ipykernel

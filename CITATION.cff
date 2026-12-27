@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript and acknowledge the original data sources."
+title: "Unifying Gaussian and Cauchy Genotype–Environment Response Models within Tsallis Statistics: A Bayesian Approach"
+type: software
+authors:
+  - family-names: "de Lima"
+    given-names: "Maxsuel M. F."
+  - family-names: "Nunes"
+    given-names: "Glauber H. S."
+  - family-names: "Fulco"
+    given-names: "Umberto L."
+keywords:
+  - Tsallis statistics
+  - genotype-environment interaction
+  - Bayesian inference
+  - nested sampling
+  - reaction norms

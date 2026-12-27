@@ -1,0 +1,161 @@
+{
+  "metodo": "tsallis-melao-medias-v1",
+  "hash_csv": "18fa792b1acdf934e86c332fd30aafe5e910847773860d38eba594a72f7a0d73",
+  "unidade": "t/ha",
+  "agregacao": "media_3_blocos",
+  "cenario": "base",
+  "seed": 2026,
+  "n_live": 400,
+  "dlogz": 0.5,
+  "min_ess": 400,
+  "y_scale": 50.0,
+  "priors": [
+    {
+      "modelo": "Linear",
+      "parametro": "a",
+      "limite_inf": -3.0,
+      "limite_sup": 5.0
+    },
+    {
+      "modelo": "Linear",
+      "parametro": "b",
+      "limite_inf": -5.0,
+      "limite_sup": 5.0
+    },
+    {
+      "modelo": "Linear",
+      "parametro": "log_sigma",
+      "limite_inf": -2.3025850929940455,
+      "limite_sup": 3.2188758248682006
+    },
+    {
+      "modelo": "Quadratico",
+      "parametro": "a",
+      "limite_inf": -3.0,
+      "limite_sup": 5.0
+    },
+    {
+      "modelo": "Quadratico",
+      "parametro": "b",
+      "limite_inf": -5.0,
+      "limite_sup": 5.0
+    },
+    {
+      "modelo": "Quadratico",
+      "parametro": "c",
+      "limite_inf": -5.0,
+      "limite_sup": 5.0
+    },
+    {
+      "modelo": "Quadratico",
+      "parametro": "log_sigma",
+      "limite_inf": -2.3025850929940455,
+      "limite_sup": 3.2188758248682006
+    },
+    {
+      "modelo": "Logistico",
+      "parametro": "A",
+      "limite_inf": 0.01,
+      "limite_sup": 5.0
+    },
+    {
+      "modelo": "Logistico",
+      "parametro": "z0",
+      "limite_inf": -5.0,
+      "limite_sup": 5.0
+    },
+    {
+      "modelo": "Logistico",
+      "parametro": "b",
+      "limite_inf": -12.0,
+      "limite_sup": 12.0
+    },
+    {
+      "modelo": "Logistico",
+      "parametro": "log_sigma",
+      "limite_inf": -2.3025850929940455,
+      "limite_sup": 3.2188758248682006
+    },
+    {
+      "modelo": "Gaussiana",
+      "parametro": "A",
+      "limite_inf": 0.01,
+      "limite_sup": 5.0
+    },
+    {
+      "modelo": "Gaussiana",
+      "parametro": "z0",
+      "limite_inf": -5.0,
+      "limite_sup": 5.0
+    },
+    {
+      "modelo": "Gaussiana",
+      "parametro": "log_h",
+      "limite_inf": -1.8971199848858813,
+      "limite_sup": 2.995732273553991
+    },
+    {
+      "modelo": "Gaussiana",
+      "parametro": "log_sigma",
+      "limite_inf": -2.3025850929940455,
+      "limite_sup": 3.2188758248682006
+    },
+    {
+      "modelo": "Cauchy",
+      "parametro": "A",
+      "limite_inf": 0.01,
+      "limite_sup": 5.0
+    },
+    {
+      "modelo": "Cauchy",
+      "parametro": "z0",
+      "limite_inf": -5.0,
+      "limite_sup": 5.0
+    },
+    {
+      "modelo": "Cauchy",
+      "parametro": "log_h",
+      "limite_inf": -1.8971199848858813,
+      "limite_sup": 2.995732273553991
+    },
+    {
+      "modelo": "Cauchy",
+      "parametro": "log_sigma",
+      "limite_inf": -2.3025850929940455,
+      "limite_sup": 3.2188758248682006
+    },
+    {
+      "modelo": "q-Gaussiana",
+      "parametro": "A",
+      "limite_inf": 0.01,
+      "limite_sup": 5.0
+    },
+    {
+      "modelo": "q-Gaussiana",
+      "parametro": "z0",
+      "limite_inf": -5.0,
+      "limite_sup": 5.0
+    },
+    {
+      "modelo": "q-Gaussiana",
+      "parametro": "log_h",
+      "limite_inf": -1.8971199848858813,
+      "limite_sup": 2.995732273553991
+    },
+    {
+      "modelo": "q-Gaussiana",
+      "parametro": "q",
+      "limite_inf": 1.0,
+      "limite_sup": 2.0
+    },
+    {
+      "modelo": "q-Gaussiana",
+      "parametro": "log_sigma",
+      "limite_inf": -2.3025850929940455,
+      "limite_sup": 3.2188758248682006
+    }
+  ],
+  "ultranest": "4.5.0",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0"
+}
