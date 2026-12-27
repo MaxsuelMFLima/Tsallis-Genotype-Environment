@@ -1,7 +1,26 @@
 # Licensing
 
-This package is prepared for author review before public release. No open-source license is assigned by this preparation step. The software copyright holders should jointly confirm the license (for example, MIT if appropriate), attribution and authority to redistribute the numerical summaries. This note is not a license or permission grant.
+## Source code
 
-Third-party data remain subject to their original providers' terms. The source datasets are not included in this package. The public barley data may be obtained from its documented source; melon data must be obtained through the original publication or authors under applicable conditions.
+The original source code and computational notebooks in this
+repository are released under the MIT License.
 
-Before making the repository public, confirm the authorship in CITATION.cff and add the chosen license.
+Users are free to use, copy, modify, and redistribute the software
+for academic, research, educational, and commercial purposes,
+subject to the conditions specified in the LICENSE file.
+
+## Data and numerical results
+
+Third-party experimental datasets remain subject to their original
+licensing and access conditions.
+
+The provenance and availability of the barley and yellow melon
+datasets are described in data/README.md.
+
+## Scientific attribution
+
+Users are encouraged to cite the associated research article
+and acknowledge the original data sources when using or extending
+the proposed methodology.
+
+Citation information is provided in CITATION.cff.
